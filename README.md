@@ -1,5 +1,9 @@
 # EgoMailExtractor Community 1.47.5
 
+[![EgoMailExtractor Pro – Demo in English](https://i.ytimg.com/vi/sRQ4mmiwwK4/hqdefault.jpg)](https://youtu.be/sRQ4mmiwwK4)
+
+[Guarda la demo di EgoMailExtractor Pro in inglese su YouTube (57 s)](https://youtu.be/sRQ4mmiwwK4) · [Confronta Community e Pro](https://www.domoticachepassione.it/wp/en/egomailextractor-comparison/)
+
 ## Novità v1.45.2
 
 Novità principali
